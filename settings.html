@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Speaks Mars - Settings</title>
+  <link rel="stylesheet" href="settings.css">
+</head>
+
+<body>
+  <div class="container">
+    <header>
+      <h1>🎯 Speaks Mars</h1>
+      <p class="tagline">Your Language Learning Companion</p>
+    </header>
+
+    <main>
+      <!-- First Run Welcome -->
+      <section id="welcomeSection" class="card welcome-card" style="display: none;">
+        <h2>👋 Welcome to Speaks Mars!</h2>
+        <p>Let's get you set up. This will only take a moment.</p>
+      </section>
+
+      <!-- API Key Configuration -->
+      <section class="card">
+        <h2>🔑 API Configuration</h2>
+        <p class="description">
+          Speaks Mars uses the Merriam-Webster Dictionary API.
+          <a href="https://dictionaryapi.com/" target="_blank">Get your free API key here</a>.
+        </p>
+
+        <div class="form-group">
+          <label for="apiKey">Merriam-Webster API Key</label>
+          <input type="text" id="apiKey" placeholder="Enter your API key" autocomplete="off">
+        </div>
+
+        <button id="saveApiKey" class="btn btn-primary">Save API Key</button>
+        <div id="apiKeyStatus" class="status-message"></div>
+      </section>
+
+      <!-- Usage Instructions -->
+      <section class="card">
+        <h2>📖 How to Use</h2>
+        <ol class="instructions">
+          <li>Select any single word on a webpage</li>
+          <li>Press <kbd>Shift</kbd> + <kbd>P</kbd></li>
+          <li>View the definition and click the pronunciation button to hear it</li>
+          <li>Your searches are automatically saved to history</li>
+        </ol>
+      </section>
+
+      <!-- Search History -->
+      <section class="card">
+        <div class="card-header">
+          <h2>📚 Search History</h2>
+          <button id="clearHistory" class="btn btn-secondary">Clear All</button>
+        </div>
+
+        <div id="historyList" class="history-list">
+          <p class="empty-state">No search history yet. Start looking up words!</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Made with ❤️ for language learners | Version 1.0.0</p>
+    </footer>
+  </div>
+
+  <script src="settings.js"></script>
+</body>
+
+</html>

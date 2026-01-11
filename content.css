@@ -1,0 +1,202 @@
+/* Speaks Mars - Content Script Styles */
+
+.speaks-mars-popup {
+  position: absolute;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 12px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+  min-width: 320px;
+  max-width: 450px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  color: #ffffff;
+  animation: speaksMarsSlideIn 0.3s ease-out;
+  overflow: hidden;
+}
+
+@keyframes speaksMarsSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.speaks-mars-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 16px 20px 12px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+}
+
+.speaks-mars-word-info {
+  flex: 1;
+}
+
+.speaks-mars-word-line {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.speaks-mars-word {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 700;
+  color: #ffffff;
+  text-transform: capitalize;
+}
+
+.speaks-mars-speaker-btn {
+  background: rgba(255, 255, 255, 0.2);
+  border: none;
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 16px;
+  transition: all 0.2s;
+  padding: 0;
+}
+
+.speaks-mars-speaker-btn:hover {
+  background: rgba(255, 255, 255, 0.35);
+  transform: scale(1.1);
+}
+
+.speaks-mars-speaker-btn:active {
+  transform: scale(0.95);
+}
+
+.speaks-mars-speaker-btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.speaks-mars-phonetic {
+  display: inline-block;
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.9);
+  font-style: italic;
+  margin-right: 8px;
+}
+
+.speaks-mars-pos {
+  display: inline-block;
+  font-size: 12px;
+  background: rgba(255, 255, 255, 0.2);
+  padding: 2px 8px;
+  border-radius: 4px;
+  color: #ffffff;
+  font-weight: 600;
+  text-transform: lowercase;
+}
+
+.speaks-mars-close {
+  background: none;
+  border: none;
+  color: #ffffff;
+  font-size: 28px;
+  cursor: pointer;
+  padding: 0;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  transition: background 0.2s;
+  line-height: 1;
+}
+
+.speaks-mars-close:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.speaks-mars-content {
+  padding: 16px 20px 20px;
+}
+
+.speaks-mars-definitions {
+  margin: 0 0 16px 0;
+  padding-left: 20px;
+  list-style: decimal;
+}
+
+.speaks-mars-definitions li {
+  margin-bottom: 8px;
+  font-size: 15px;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.95);
+}
+
+.speaks-mars-definitions li:last-child {
+  margin-bottom: 0;
+}
+
+/* Loading State */
+.speaks-mars-loading {
+  padding: 24px;
+  text-align: center;
+}
+
+.speaks-mars-spinner {
+  width: 40px;
+  height: 40px;
+  margin: 0 auto 12px;
+  border: 4px solid rgba(255, 255, 255, 0.3);
+  border-top-color: #ffffff;
+  border-radius: 50%;
+  animation: speaksMarsSpinnerRotate 0.8s linear infinite;
+}
+
+@keyframes speaksMarsSpinnerRotate {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.speaks-mars-loading p {
+  margin: 0;
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* Error State */
+.speaks-mars-error {
+  padding: 20px;
+  text-align: center;
+}
+
+.speaks-mars-error p {
+  margin: 0 0 16px 0;
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.95);
+  line-height: 1.5;
+}
+
+.speaks-mars-close-btn {
+  padding: 10px 24px;
+  background: rgba(255, 255, 255, 0.95);
+  color: #667eea;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.speaks-mars-close-btn:hover {
+  background: #ffffff;
+  transform: translateY(-1px);
+}

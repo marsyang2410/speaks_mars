@@ -1,0 +1,51 @@
+{
+  "manifest_version": 2,
+  "name": "Speaks Mars",
+  "version": "1.0.0",
+  "description": "A browser extension for language learners that provides word definitions and pronunciations",
+  "author": "Mars Yang",
+  
+  "icons": {
+    "48": "icons/icon-48.png",
+    "96": "icons/icon-96.png",
+    "128": "icons/icon-128.png"
+  },
+
+  "permissions": [
+    "storage",
+    "activeTab",
+    "<all_urls>"
+  ],
+
+  "background": {
+    "scripts": ["background.js"],
+    "persistent": false
+  },
+
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_end"
+    }
+  ],
+
+  "browser_action": {
+    "default_icon": {
+      "48": "icons/icon-48.png"
+    },
+    "default_title": "Speaks Mars Settings"
+  },
+
+  "options_ui": {
+    "page": "settings.html",
+    "open_in_tab": true
+  },
+
+  "web_accessible_resources": [
+    "popup.html",
+    "popup.css",
+    "popup.js"
+  ]
+}
